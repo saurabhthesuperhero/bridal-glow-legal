@@ -12,7 +12,7 @@ h1{color:#c63f6c;font-size:1.7em}h2{color:#a67923;margin-top:1.6em}h3{color:#7d4
 </li><li>The game never uses your camera, microphone, contacts or GPS.
 </li></ul>
 <h2>Online features (our server)</h2>
-<p>The online features run on our own server on <strong>Cloudflare</strong> (Workers, D1 database and R2 storage), which processes the data for us as our service provider. The game joins the online features (creates your player id) only after you finish the tutorial, and sends nothing to our server while <strong>Online features</strong> is turned off in <em>Settings</em> (the game then plays offline with AI stylists, always labelled <strong>AI</strong>).</p>
+<p>The online features come with <strong>version 2.0</strong> of the game; earlier versions have none and send nothing to our server. They run on our own server on <strong>Cloudflare</strong> (Workers, D1 database and R2 storage), which processes the data for us as our service provider. The game joins the online features (creates your player id) only after you finish the tutorial, and sends nothing to our server while <strong>Online features</strong> is turned off in <em>Settings</em> (the game then plays offline with AI stylists, always labelled <strong>AI</strong>).</p>
 <h3>Your player id and public profile</h3>
 <ul><li>When you first go online, the server creates a random <strong>player id</strong> (and a public id and invite code). It is not linked to your name, email or Google account.
 </li><li>Other players see the <strong>preset stylist name</strong> and <strong>avatar</strong> you pick from our list (for example "Priya K."), a frame or title you earned, and your <strong>team flag</strong>. The team is set from your connection's country when you join and you can change it.
@@ -27,7 +27,7 @@ h1{color:#c63f6c;font-size:1.7em}h2{color:#a67923;margin-top:1.6em}h3{color:#7d4
 <ul><li>The game sends your <strong>weekly league scores</strong> to run leagues of 30 players. Other players in your group see your preset name, avatar, flag and scores, and team boards add up scores by country.
 </li></ul>
 <h3>Share links, fan hearts and reports</h3>
-<ul><li>Tapping <strong>Share</strong> with a link uploads the picture of your in-game bride (made only of game items), the list of items, the bride's game name, the stars or rank on the card and your game language. This creates a link that anyone who has it can open. <strong>Pictures and links are deleted after 30 days, and the rest of the share record after 120 days.</strong> A plain picture share without a link uploads nothing.
+<ul><li>Tapping <strong>Share</strong> with a link uploads the picture of your in-game bride (made only of game items), the list of items, the bride's game name, the stars or rank on the card and your game language. This creates a link on our share site <strong>bridalglow.pages.dev</strong> (also run on Cloudflare) that anyone who has it can open. <strong>Pictures and links are deleted after 30 days, and the rest of the share record after 120 days.</strong> A plain picture share without a link uploads nothing.
 </li><li>People who open a link can give a 💖 (fan heart). In the game it is tied to your player id. On the web page we keep only a daily-changing one-way hash of the IP address and browser for 31 days, so each visitor can give one 💖 a day. Share pages use no cookies, no ads and no analytics. <strong>Cloudflare Turnstile</strong> checks that a person, not a bot, pressed 💖 or Report.
 </li><li><strong>Reports</strong> (a reason picked from a list) and <strong>blocks</strong> are stored with your player id so we can review them.
 </li></ul>
@@ -53,7 +53,7 @@ h1{color:#c63f6c;font-size:1.7em}h2{color:#a67923;margin-top:1.6em}h3{color:#7d4
 <h2>Deleting your data</h2>
 <ul><li><strong>In the game:</strong> <em>Settings › Delete my online data</em> removes your player profile, contest looks, votes, league history, share links and pictures, fan hearts you gave, reports, blocks and cloud save from our server, and unlinks you from friend invite records. The game on your phone stays.
 </li><li><strong>By email:</strong> write to <strong>superprogrammersaurabh@gmail.com</strong> with your player id (<em>Settings › Your player id</em>, or <em>Settings › Request deletion by email</em>, which fills it in). We delete the data within 30 days.
-</li><li><strong>Share pages:</strong> every share page links to a "Delete my data" page with the same steps.
+</li><li><strong>On the web:</strong> <a href="https://bridalglow.pages.dev/delete">bridalglow.pages.dev/delete</a> explains the same steps, and every share page links to it.
 </li><li><strong>Automatically:</strong> see the table above; online data is deleted 400 days after you last used the online features.
 </li><li><strong>On your phone:</strong> <em>Settings › Reset progress</em> or uninstalling removes everything stored on the device.
 </li><li>For ads, analytics and Play Games data, see the sections below.

@@ -1,84 +1,129 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Privacy Policy – Bridal Glow</title><style>body{font-family:-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:24px 18px 60px;line-height:1.6;color:#4a2735;background:#fff7f2}
-h1{color:#c63f6c;font-size:1.7em}h2{color:#a67923;margin-top:1.6em}a{color:#c63f6c}</style></head><body>
+h1{color:#c63f6c;font-size:1.7em}h2{color:#a67923;margin-top:1.6em}h3{color:#7d4a5c;margin-top:1.3em}a{color:#c63f6c}table{border-collapse:collapse;width:100%;font-size:.95em}th,td{border:1px solid #ecd3c8;padding:6px 8px;text-align:left;vertical-align:top}th{background:#fbe9e1}code{background:#fbe9e1;padding:0 3px;border-radius:3px}nav{margin-top:2.4em;font-size:.95em}</style></head><body>
 <h1>Privacy Policy — Bridal Glow: Wedding Dress Up</h1>
-<p><em>Last updated: 2026-10-20</em></p>
-<p>Bridal Glow ("the app", "we") is a single-player dress-up and makeover game. This policy explains what information is processed when you play.</p>
-<h2>Information we collect</h2>
-<ul>
-<li><strong>We do not ask for, collect or store your name, email, contacts, photos or location on our servers.</strong> We do not have any servers.</li>
-<li><strong>Game progress</strong> (coins, unlocked items, saved looks, salon, league and event progress, settings) is stored <strong>only on your device</strong>. Uninstalling the app deletes it.</li>
-<li>The <strong>stylist name</strong> you can optionally type in Settings stays on your device and is never uploaded.</li>
-<li><strong>Photos you save</strong> from the game are images of your in-game styled character. They stay on your device (app storage or your gallery, if you choose to save there). They are shared only when you use the share button.</li>
-</ul>
+<p><em>Last updated: 2026-11-15 (version 2.0)</em></p>
+<p>Bridal Glow ("the game", "we", "us") is a dress-up and makeover game published on Google Play by <strong>Saikaizen Innovations</strong>. This policy explains what information is processed when you play, why, how long it is kept and how to delete it. The <a href="terms.html">Terms of Use</a> cover the rules of the online features.</p>
+<p><strong>In short:</strong> the game never asks for your name, email, contacts, photos or precise location. Most of the game stays on your phone. The online features (Bride Battle contests, voting, leagues, share links, fan hearts, friend invites and cloud save) use an <strong>anonymous player id</strong> and the preset name and avatar you pick from a list, and keep that data on our server (Cloudflare) only as long as the features need it. Analytics and crash reports go only to Google Firebase. We do not sell your data.</p>
+<h2>What stays on your phone</h2>
+<ul><li><strong>Game progress</strong> (coins, items, saved looks, salon, events, settings) is stored on your device. Uninstalling the app deletes it, unless you use cloud save (below).
+</li><li>The <strong>stylist name you can type</strong> in Settings never leaves your phone: it is not uploaded, not in cloud save and not in analytics.
+</li><li><strong>Photos you save</strong> are pictures of your in-game bride. They stay on your device (or in your gallery, if you choose) until you share them.
+</li><li>The game never uses your camera, microphone, contacts or GPS.
+</li></ul>
+<h2>Online features (our server)</h2>
+<p>The online features come with <strong>version 2.0</strong> of the game; earlier versions have none and send nothing to our server. They run on our own server on <strong>Cloudflare</strong> (Workers, D1 database and R2 storage), which processes the data for us as our service provider. The game joins the online features (creates your player id) only after you finish the tutorial, and sends nothing to our server while <strong>Online features</strong> is turned off in <em>Settings</em> (the game then plays offline with AI stylists, always labelled <strong>AI</strong>).</p>
+<h3>Your player id and public profile</h3>
+<ul><li>When you first go online, the server creates a random <strong>player id</strong> (and a public id and invite code). It is not linked to your name, email or Google account.
+</li><li>Other players see the <strong>preset stylist name</strong> and <strong>avatar</strong> you pick from our list (for example "Priya K."), a frame or title you earned, and your <strong>team flag</strong>. The team is set from your connection's country when you join and you can change it.
+</li><li>With every request the game also sends its version and your game language.
+</li></ul>
+<h3>Contests and voting (Bride Battle)</h3>
+<ul><li>When you enter a contest, the game sends your <strong>look</strong> (the list of game items, the pose and the venue; no photo) to the server. Other players see it, rendered by their own game, with your preset name and flag.
+</li><li>When you vote, the server counts which of two looks you picked. Votes are counted on the looks; nobody can see how you voted. The server also keeps which looks you have already seen and your vote counters, so you are not shown the same pair twice and so votes stay fair.
+</li><li>Contest stars, ranks and results are calculated on the server.
+</li></ul>
+<h3>Leagues and teams</h3>
+<ul><li>The game sends your <strong>weekly league scores</strong> to run leagues of 30 players. Other players in your group see your preset name, avatar, flag and scores, and team boards add up scores by country.
+</li></ul>
+<h3>Share links, fan hearts and reports</h3>
+<ul><li>Tapping <strong>Share</strong> with a link uploads the picture of your in-game bride (made only of game items), the list of items, the bride's game name, the stars or rank on the card and your game language. This creates a link on our share site <strong>bridalglow.pages.dev</strong> (also run on Cloudflare) that anyone who has it can open. <strong>Pictures and links are deleted after 30 days, and the rest of the share record after 120 days.</strong> A plain picture share without a link uploads nothing.
+</li><li>People who open a link can give a 💖 (fan heart). In the game it is tied to your player id. On the web page we keep only a daily-changing one-way hash of the IP address and browser for 31 days, so each visitor can give one 💖 a day. Share pages use no cookies, no ads and no analytics. <strong>Cloudflare Turnstile</strong> checks that a person, not a bot, pressed 💖 or Report.
+</li><li><strong>Reports</strong> (a reason picked from a list) and <strong>blocks</strong> are stored with your player id so we can review them.
+</li></ul>
+<h3>Friend invites</h3>
+<ul><li>If you install the game from a friend's link, Google Play tells the game which link it was. The game sends that link id, the click and install times, your player id and a <strong>one-way hash of the device's Android ID</strong> to our server once, so each device can count for a friend reward only once. The server also keeps a one-way hash of your network and the day for 30 days to spot self-invites.
+</li><li>When the server sees that you really play (on 2 different days), your friend gets a reward. This invite record is kept up to 12 months; after that a rewarded invite keeps only the two player ids (so the lifetime reward limit still works).
+</li></ul>
+<h3>Cloud save</h3>
+<ul><li>To keep your progress safe on a new phone, the game uploads your <strong>game progress</strong> (levels, coins, items, salon, events, the tour region the game picked for you, VIP end date and which packs you own) to the server. It never contains the typed stylist name or your purchase receipts.
+</li><li>A <strong>recovery code</strong> moves your progress to a new phone. The server keeps only a one-way hash of the code, and a code works once.
+</li><li>If you choose <strong>Back up with Play Games</strong>, the server stores a one-way hash of your Play Games player id to find your save again.
+</li></ul>
+<h3>Fraud prevention and security</h3>
+<ul><li><strong>Device hash:</strong> a one-way hash of the device's Android ID, sent once when you join. The server stores only a further keyed hash of it, to stop one phone from creating many players or collecting the same friend reward again.
+</li><li><strong>Play Integrity:</strong> the game may ask Google Play to confirm it is the real app on a real device. The server keeps only a pass/fail flag, never the token. Share pictures from unconfirmed installs are shown on the web as a standard Bridal Glow card.
+</li><li><strong>IP address:</strong> Cloudflare processes your IP address briefly to deliver requests, limit abuse and protect the service. We never store raw IP addresses; rate limits use short-lived keyed hashes.
+</li><li>The player id and the device hash go <strong>only</strong> to our server. They are never sent to Firebase Analytics, Crashlytics or any ad network.
+</li></ul>
+<h3>What we never collect</h3>
+<p>Your real name, email, phone number, contacts, photos from your gallery or camera, precise location, chat or any free text (the game has none), and push-notification tokens (all reminders are local).</p>
+<h3>How long online data is kept</h3>
+<table><thead><tr><th>Data</th><th>Kept</th></tr></thead><tbody><tr><td>Player id, preset profile, vote counters, blocks, device hash, integrity flag</td><td>until you delete it, or 400 days after you last used the online features</td></tr><tr><td>Contest looks, their stars and votes</td><td>21 days after the contest ends (Hall of Fame winners stay until you delete them, or 400 days after you last used the online features)</td></tr><tr><td>League groups / league results</td><td>8 weeks / 26 weeks</td></tr><tr><td>Share pictures and links / share records</td><td>30 days / 120 days</td></tr><tr><td>Fan hearts</td><td>31 days (web) / 120 days (in the game)</td></tr><tr><td>Reports</td><td>90 days</td></tr><tr><td>Friend invite records</td><td>network hash 30 days; records up to 12 months (a rewarded invite then keeps only the two player ids)</td></tr><tr><td>Cloud save, recovery-code hash, Play Games hash</td><td>until you delete it, or 400 days after you last used the online features</td></tr><tr><td>IP addresses</td><td>not stored</td></tr></tbody></table>
+<h2>Deleting your data</h2>
+<ul><li><strong>In the game:</strong> <em>Settings › Delete my online data</em> removes your player profile, contest looks, votes, league history, share links and pictures, fan hearts you gave, reports, blocks and cloud save from our server, and unlinks you from friend invite records. The game on your phone stays.
+</li><li><strong>By email:</strong> write to <strong>superprogrammersaurabh@gmail.com</strong> with your player id (<em>Settings › Your player id</em>, or <em>Settings › Request deletion by email</em>, which fills it in). We delete the data within 30 days.
+</li><li><strong>On the web:</strong> <a href="https://bridalglow.pages.dev/delete">bridalglow.pages.dev/delete</a> explains the same steps, and every share page links to it.
+</li><li><strong>Automatically:</strong> see the table above; online data is deleted 400 days after you last used the online features.
+</li><li><strong>On your phone:</strong> <em>Settings › Reset progress</em> or uninstalling removes everything stored on the device.
+</li><li>For ads, analytics and Play Games data, see the sections below.
+</li></ul>
 <h2>Analytics and crash reports (Firebase)</h2>
-<ul>
-<li>The app uses <strong>Google Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> to understand how the game is played and to fix crashes.</li>
-<li>Firebase Analytics collects <strong>app interactions</strong> (for example: a level started or finished, its score and stars, which game screens were opened, whether a reward or an in-app purchase was completed and its price) and <strong>device information</strong> (device model, Android version, app version, language, country/approximate location derived from the IP address) together with a <strong>Firebase installation ID</strong> and, where allowed, the <strong>Android Advertising ID</strong>.</li>
-<li>Crashlytics collects <strong>crash logs and diagnostics</strong> (stack traces, device model, OS version, free memory and disk, the level being played) when the app crashes or hits an error.</li>
-<li>We use this data only for <strong>analytics</strong> (improving the game) and <strong>fixing crashes</strong>.</li>
-<li>We <strong>never</strong> send your name, email, photos, your saved looks or any text you type. Events only contain game ids and numbers.</li>
-<li>This data is processed by <strong>Google as our processor</strong> under the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase data processing terms</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>; see also <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>. It is kept for up to 14 months (Analytics) and 90 days (Crashlytics).</li>
-<li>Data is encrypted in transit. You can reset the Advertising ID in your Android settings; uninstalling the app removes the Firebase installation ID.</li>
-</ul>
+<ul><li>The app uses <strong>Google Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> to understand how the game is played and to fix crashes.
+</li><li>Firebase Analytics collects <strong>app interactions</strong> (for example: a level started or finished, its score and stars, which game screens were opened, contest entries, votes and shares as counts, whether a reward or an in-app purchase was completed and its price) and <strong>device information</strong> (device model, Android version, app version, language, country/approximate location derived from the IP address, and a coarse region group derived on the device from the SIM, network or time-zone country) together with a <strong>Firebase installation ID</strong> and, where allowed, the <strong>Android Advertising ID</strong>.
+</li><li>Crashlytics collects <strong>crash logs and diagnostics</strong> (stack traces, device model, OS version, free memory and disk, the level being played) when the app crashes or hits an error.
+</li><li>We use this data only for <strong>analytics</strong> (improving the game) and <strong>fixing crashes</strong>. All game analytics go to Firebase; our own server keeps no analytics.
+</li><li>We <strong>never</strong> send your name, email, photos, your typed stylist name, your player id, the device hash or any text you type. Events only contain game ids and numbers.
+</li><li>This data is processed by <strong>Google as our processor</strong> under the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase data processing terms</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>; see also <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>. It is kept for up to 14 months (Analytics) and 90 days (Crashlytics).
+</li><li>Data is encrypted in transit. You can reset the Advertising ID in your Android settings; uninstalling the app removes the Firebase installation ID.
+</li></ul>
 <h2>Firebase Remote Config</h2>
-<ul>
-<li>The app uses <strong>Firebase Remote Config</strong> to download small settings (for example, the "More games" page) without an app update.</li>
-<li>Remote Config uses the <strong>Firebase installation ID</strong> to deliver these settings. It does not receive any personal information or gameplay content.</li>
-</ul>
-<h2>Google Play Games Services (leaderboards and achievements)</h2>
-<ul>
-<li>Leaderboards and achievements use <strong>Google Play Games Services</strong>. Using them is <strong>optional</strong>: the game never requires a Play Games sign-in and works fully without it (the weekly league then runs on your device only).</li>
-<li>If you are signed in to Play Games, Google provides the app with your <strong>Play Games player ID, gamertag (display name) and avatar</strong>. The app uses them only to show you and other players on the leaderboards, in the league and on achievements. They stay on your device; we do not have servers that receive them.</li>
-<li>Your <strong>scores</strong> (for example, stars earned this week and Fashion Battle wins) and <strong>achievement unlocks</strong> are sent to Google Play Games so that leaderboards can rank them. Other Play Games players can see your gamertag, avatar and score on public leaderboards, as set by your Play Games profile visibility.</li>
-<li>Play Games data is managed by Google under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. You can change your profile visibility, or <strong>delete your Play Games profile and game data</strong>, in your Play Games profile settings (Google Play Games app or <em>Play Store › Profile › Play Games</em>).</li>
-<li>The weekly league includes <strong>AI stylists</strong> (computer-controlled players) so every group is full; they are labelled in the game, and real players are shown with a ✓.</li>
-</ul>
+<ul><li>The app uses <strong>Firebase Remote Config</strong> to download small settings (for example, the "More games" page, contest and sharing switches) without an app update.
+</li><li>Remote Config uses the <strong>Firebase installation ID</strong> to deliver these settings. It does not receive any personal information or gameplay content.
+</li></ul>
+<h2>Google Play Games Services (leaderboards, achievements, cloud-save link)</h2>
+<ul><li>Leaderboards and achievements use <strong>Google Play Games Services</strong>. Using them is <strong>optional</strong>: the game never requires a Play Games sign-in.
+</li><li>If you are signed in to Play Games, Google provides the app with your <strong>Play Games player ID, gamertag (display name) and avatar</strong>. The app uses them to show you on the leaderboards and achievements. They are not sent to our server; only if you link cloud save to Play Games does our server receive a one-way hash of the player ID (see Cloud save).
+</li><li>Your <strong>scores</strong> and <strong>achievement unlocks</strong> are sent to Google Play Games so that leaderboards can rank them. Other Play Games players can see your gamertag, avatar and score on public leaderboards, as set by your Play Games profile visibility.
+</li><li>Play Games data is managed by Google under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. You can change your profile visibility, or <strong>delete your Play Games profile and game data</strong>, in your Play Games profile settings (Google Play Games app or <em>Play Store › Profile › Play Games</em>).
+</li><li>Leagues and contests include <strong>AI stylists</strong> (computer-controlled players) when there are not enough real players; they are always labelled <strong>AI</strong> in the game.
+</li></ul>
 <h2>Notifications</h2>
-<ul>
-<li>Daily and event reminders are <strong>local notifications</strong>: they are scheduled on your device by the app itself. No push service is used and no data is sent to schedule them.</li>
-<li>The app asks for notification permission only after a few levels. You can turn reminders off in <em>Settings › Reminders</em> or in your Android settings.</li>
-</ul>
+<ul><li>Daily, contest and event reminders are <strong>local notifications</strong>: they are scheduled on your device by the app itself. No push service is used, no push token exists, and no data is sent to schedule them.
+</li><li>The app asks for notification permission only after a few levels. You can turn reminders off in <em>Settings › Reminders</em> or in your Android settings.
+</li></ul>
 <h2>Advertising</h2>
-<ul>
-<li>The app shows ads served by <strong>Google AdMob</strong>.</li>
-<li>To show and measure ads, the Google Mobile Ads SDK may collect and process:
-<ul>
-<li>device and advertising identifiers (Android Advertising ID / App Set ID)</li>
-<li>IP address (used to estimate an approximate location)</li>
-<li>app interaction and performance/diagnostic data</li>
-</ul></li>
-<li>This data is processed by Google under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and the <a href="https://support.google.com/admob/answer/6128543">AdMob policies</a>.</li>
-<li>Users in the European Economic Area, the UK and Switzerland are asked for consent through Google's certified consent tool before personalized ads are shown. You can change your choice later in the app's Settings.</li>
-<li>You can reset your advertising ID or opt out of personalized ads in your Android settings: <em>Settings › Google › Ads</em>.</li>
-</ul>
+<!-- TODO(mon-mediation): when mediation lands (owner sets up Liftoff/Meta, E10), add the mediation partners here and in
+     terms/Data safety: "AdMob may also request ads from these partners: Liftoff Monetize (Vungle) and Meta Audience
+     Network", with links to their privacy policies, and list them in the EEA consent (GDPR partners) section. -->
+<ul><li>The app shows ads served by <strong>Google AdMob</strong>.
+</li><li>To show and measure ads, the Google Mobile Ads SDK may collect and process:
+<ul><li>device and advertising identifiers (Android Advertising ID / App Set ID)
+</li><li>IP address (used to estimate an approximate location)
+</li><li>app interaction and performance/diagnostic data
+</li></ul>
+</li><li>This data is processed by Google under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and the <a href="https://support.google.com/admob/answer/6128543">AdMob policies</a>.
+</li><li>Users in the European Economic Area, the UK and Switzerland are asked for consent through Google's certified consent tool before personalized ads are shown. You can change your choice later in the app's Settings.
+</li><li>You can reset your advertising ID or opt out of personalized ads in your Android settings: <em>Settings › Google › Ads</em>.
+</li><li>Our own server and our share pages show no ads and never receive advertising IDs.
+</li></ul>
 <h2>In-app purchases</h2>
-<ul>
-<li>The app offers optional in-app purchases (gem and coin packs, a one-time Starter Pack and the VIP Pass subscription).</li>
-<li>All payments are processed by <strong>Google Play</strong>. We never see or store your card or payment details. Google handles them under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
-<li>The app stores the purchase receipt id and your VIP expiry date <strong>on your device only</strong>, so that each purchase is delivered once and can be restored. A completed purchase (product and price) is also counted in Firebase Analytics as described above.</li>
-<li>Manage or cancel the VIP subscription at any time in the Google Play Store: <em>Profile › Payments &amp; subscriptions › Subscriptions</em>.</li>
-</ul>
+<ul><li>The app offers optional in-app purchases (gem and coin packs, one-time packs, item sets and passes, and the VIP Pass subscription). There are no free trials.
+</li><li>All payments are processed by <strong>Google Play</strong>. We never see or store your card or payment details. Google handles them under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.
+</li><li>Purchase receipts stay <strong>on your device</strong> so that each purchase is delivered once and can be restored. If you use cloud save, it includes your VIP end date and which packs you own (not the receipts). A completed purchase (product and price) is also counted in Firebase Analytics as described above.
+</li><li>Manage or cancel the VIP subscription at any time in the Google Play Store: <em>Profile › Payments &amp; subscriptions › Subscriptions</em>.
+</li></ul>
 <h2>Children</h2>
-<ul>
-<li>Bridal Glow is designed for a general audience of ages <strong>13 and up</strong>. It is not directed at children under 13.</li>
-<li>The game has <strong>no chat</strong> and no way to send messages or free text to other players. The only text you can type (an optional stylist name) stays on your device.</li>
-<li>If we learn that a user is under 13, the app requests only non-personalized, child-appropriate ads (G rated).</li>
-</ul>
+<ul><li>Bridal Glow is designed for a general audience of ages <strong>13 and up</strong>. It is not directed at children under 13.
+</li><li>The game has <strong>no chat</strong> and no way to send messages or free text to other players. Public names are picked from a preset list, and the only text you can type (an optional stylist name) stays on your device.
+</li><li>If we learn that a user is under 13, the app requests only non-personalized, child-appropriate ads (G rated). A parent can ask us to delete a child's online data by email (below).
+</li></ul>
 <h2>Data sharing and selling</h2>
-<p>We do not sell your data. Aside from the ad, analytics, crash, Remote Config and Play Games processing described above, which Google performs, we do not share data with third parties.</p>
-<h2>Data deletion</h2>
-<p>All game data lives on your device. To delete it:</p>
-<ul>
-<li>use <em>Settings › Reset progress</em> in the app, or</li>
-<li>uninstall the app.</li>
-</ul>
-<p>For ad data, use your Android ad settings (see above). For leaderboard scores and achievements, delete your Play Games data in your Play Games profile settings (see above). Analytics and crash data are not linked to your identity; to ask for deletion of the analytics data tied to your device, email us (below).</p>
+<ul><li>We do <strong>not</strong> sell your data and do not share it with data brokers.
+</li><li>Service providers process data for us: <strong>Cloudflare</strong> (our server, storage and bot checks) and <strong>Google</strong> (Firebase, Play Games, Play Integrity, Play billing and AdMob as described above).
+</li><li>Other players and anyone with a share link see only what is described above (looks, preset name, avatar, flag, scores, fan hearts). We may disclose data if the law requires it.
+</li></ul>
+<h2>Where data is processed, and your rights</h2>
+<ul><li>Our server runs on Cloudflare's global network, and Google processes data in its own data centres. Data may therefore be processed outside your country, with the safeguards those providers offer.
+</li><li>We use data to provide the game features you choose, to keep contests and rewards fair and secure (our legitimate interest), and, for personalized ads, with your consent where the law requires it.
+</li><li>You can ask for a copy of your online data, ask us to correct or delete it, or object to its use, by email (below). You can also complain to your local data protection authority.
+</li></ul>
 <h2>Security</h2>
-<p>Data in transit to Google's ad, analytics, crash, Remote Config and Play Games services is encrypted (HTTPS).</p>
+<p>All data in transit to our server and to Google's ad, analytics, crash, Remote Config and Play Games services is encrypted (HTTPS). Access to our server is limited to the developer. Recovery codes, device ids and network data are stored only as one-way hashes.</p>
 <h2>Changes</h2>
 <p>We may update this policy. Changes will be posted on this page with a new date.</p>
 <h2>Contact</h2>
-<p>Questions? Email <strong><a href="mailto:superprogrammersaurabh@gmail.com">superprogrammersaurabh@gmail.com</a></strong>.</p>
+<p>Questions or deletion requests? Email <strong>superprogrammersaurabh@gmail.com</strong>.</p>
 <p>If you use <em>Settings › Contact us</em>, your email app opens with the app version, device model, Android version and game language filled in to help us answer. Nothing is sent unless you send that email yourself.</p>
+<nav><a href="index.html">Bridal Glow</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></nav>
 </body></html>
